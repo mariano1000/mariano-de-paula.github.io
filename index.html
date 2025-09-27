@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio profesional de Mariano De Paula, experto en inteligencia artificial aplicada a robótica y procesos industriales." />
+  <title>Dr. Mariano De Paula - Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="language-switcher">
+        <span class="language-label lang-es">Idioma:</span>
+        <span class="language-label lang-en">Language:</span>
+        <span class="language-label lang-pt">Idioma:</span>
+        <button class="language-btn" onclick="changeLanguage('es')" title="Español">
+          <img src="https://flagcdn.com/w20/ar.png" alt="Español">
+          <span>ARG</span>
+        </button>
+        <button class="language-btn" onclick="changeLanguage('en')" title="English">
+          <img src="https://flagcdn.com/w20/us.png" alt="English">
+          <span>US</span>
+        </button>
+        <button class="language-btn" onclick="changeLanguage('pt')" title="Português">
+          <img src="https://flagcdn.com/w20/br.png" alt="Português">
+          <span>BR</span>
+        </button>
+      </div>
+      <h1 class="lang-es">Dr. Mariano De Paula</h1>
+      <h1 class="lang-en">Ph.D. Mariano De Paula</h1>
+      <h1 class="lang-pt">Dr. Mariano De Paula</h1>
+      <p class="tagline lang-es">
+        <span class="robot-icon">🎓</span> Doctor en Ingeniería | 15+ años en IA para <span class="robot-icon">🤖</span> Robótica · <span class="robot-icon">⚙️</span> Automatización · <span class="robot-icon">🏭</span> Industria · <span class="robot-icon">⚡</span> Energía · <span class="robot-icon">🧬</span> Salud · <span class="robot-icon">💼</span> Negocios
+      </p>
+
+      <p class="tagline lang-en">
+        <span class="robot-icon">🎓</span> PhD in Engineering | 15+ years in AI for <span class="robot-icon">🤖</span> Robotics · <span class="robot-icon">⚙️</span> Automation · <span class="robot-icon">🏭</span> Industry · <span class="robot-icon">⚡</span> Energy · <span class="robot-icon">🧬</span> Healthcare · <span class="robot-icon">💼</span> Business
+      </p>
+
+      <p class="tagline lang-pt">
+        <span class="robot-icon">🎓</span> Doutor em Engenharia | 15+ anos em IA para <span class="robot-icon">🤖</span> Robótica · <span class="robot-icon">⚙️</span> Automação · <span class="robot-icon">🏭</span> Indústria · <span class="robot-icon">⚡</span> Energia · <span class="robot-icon">🧬</span> Saúde · <span class="robot-icon">💼</span> Negócios
+      </p>
+      <nav>
+        <ul>
+          <li><a href="#inicio" class="lang-es">Inicio</a><a href="#inicio" class="lang-en">Home</a><a href="#inicio" class="lang-pt">Início</a></li>
+          <li><a href="#habilidades" class="lang-es">Habilidades</a><a href="#habilidades" class="lang-en">Skills</a><a href="#habilidades" class="lang-pt">Habilidades</a></li>
+          <li><a href="#proyectos" class="lang-es">Proyectos</a><a href="#proyectos" class="lang-en">Projects</a><a href="#proyectos" class="lang-pt">Projetos</a></li>
+          <li><a href="#contacto" class="lang-es">Contacto</a><a href="#contacto" class="lang-en">Contact</a><a href="#contacto" class="lang-pt">Contato</a></li>
+        </ul>
+      </nav>
+      
+      <div class="contact-logos">
+        <a href="https://www.linkedin.com/in/mariano-de-paula-a06a9b96/" target="_blank">
+          <svg viewBox="0 0 24 24">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          <span class="lang-es">LinkedIn</span>
+          <span class="lang-en">LinkedIn</span>
+          <span class="lang-pt">LinkedIn</span>
+        </a>
+        <a href="https://scholar.google.com/citations?user=pl3-OGEAAAAJ" target="_blank">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/>
+          </svg>
+          <span class="lang-es">Google Scholar</span>
+          <span class="lang-en">Google Scholar</span>
+          <span class="lang-pt">Google Scholar</span>
+        </a>
+        <a href="https://orcid.org/0000-0001-7582-9188" target="_blank">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm-1.958 5.418c.93 0 1.682.753 1.682 1.682s-.753 1.682-1.682 1.682-1.682-.753-1.682-1.682.753-1.682 1.682-1.682zm1.878 12.678h-3.756v-8.12h3.756v8.12zm1.188 0v-8.12h3.756v1.44h-2.197v1.44h2.197v1.44h-2.197v1.44h2.197v1.44h-3.756z"/>
+          </svg>
+          <span>ORCID</span>
+        </a>
+        <a href="https://www.researchgate.net/profile/Mariano-De-Paula?ev=hdr_xprf" target="_blank">
+          <svg viewBox="0 0 24 24">
+            <path d="M5.5 0a5.5 5.5 0 1 0 0 11 5.5 5.5 0 1 0 0-11zm2.939 7.5h-5.88a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h5.88a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5zm-2.939-6a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 1a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm0 1a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm0 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm0 1a.5.5 0 1 1 0 1 .5.5 0 0 1 0-1z"/>
+          </svg>
+          <span class="lang-es">ResearchGate</span>
+          <span class="lang-en">ResearchGate</span>
+          <span class="lang-pt">ResearchGate</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <div class="container">
+        <h2 class="lang-es">Sobre mí</h2>
+        <h2 class="lang-en">About Me</h2>
+        <h2 class="lang-pt">Sobre mim</h2>
+        <p class="lang-es">Tengo un <span class="highlight">Doctorado en Ingeniería</span> y desarrollo una carrera como <span class="highlight">investigador</span>, con más de 15 años de experiencia aplicando métodos avanzados de <span class="highlight">inteligencia artificial</span> y técnicas propias de la  <span class="highlight">ingeniería aplicada</span> para diseñar soluciones innovadoras, siempre con un enfoque práctico y orientado a <span class="highlight">resultados tangibles.</span>
+
+        He desarrollado soluciones para empresas de sectores como <span class="highlight">manufactura, energía, textiles, logística y salud</span>, diseñando e integrando <span class="highlight">sistemas inteligentes</span> que combinan <span class="highlight">machine learning, visión artificial, automatización de procesos y control distribuido</span>. Muchas de estas soluciones operan en <span class="highlight">entornos industriales IoT</span>, con capacidad de <span class="highlight">toma de decisiones en tiempo real y trazabilidad inteligente</span>. <br>
+
+        <strong>Mi diferencial</strong> es unir conocimiento técnico profundo con una visión práctica de negocio: <strong>Convierto IA de frontera en ventajas competitivas sostenibles.</strong>
+        </p>
+        <p class="lang-en">
+          I hold a <span class="highlight">Ph.D. in Engineering</span> and have built a career as a <span class="highlight">researcher</span>, with over 15 years of experience applying advanced <span class="highlight">artificial intelligence</span> methods and <span class="highlight">engineering techniques</span> to design innovative solutions, always with a practical mindset and a focus on <span class="highlight">tangible results</span>.
+
+          I have developed solutions for companies in sectors such as <span class="highlight">manufacturing, energy, textiles, logistics, and healthcare</span>, designing and integrating <span class="highlight">intelligent systems</span> that combine <span class="highlight">machine learning, computer vision, process automation, and distributed control</span>. Many of these solutions operate in <span class="highlight">industrial IoT environments</span>, with the ability for <span class="highlight">real-time decision-making and intelligent traceability</span>. <br>
+
+          <strong>What sets me apart</strong> is the ability to bridge deep technical knowledge with practical business thinking: <strong>I turn cutting-edge AI into sustainable competitive advantages.</strong>
+        </p>
+        <p class="lang-pt">
+          Sou <span class="highlight">Doutor em Engenharia</span> e desenvolvi uma carreira como <span class="highlight">pesquisador</span>, com mais de 15 anos de experiência aplicando métodos avançados de <span class="highlight">inteligência artificial</span> e técnicas de <span class="highlight">engenharia aplicada</span> para projetar soluções inovadoras, sempre com uma abordagem prática e focada em <span class="highlight">resultados concretos</span>.
+
+          Desenvolvi soluções para empresas dos setores de <span class="highlight">manufatura, energia, têxtil, logística e saúde</span>, projetando e integrando <span class="highlight">sistemas inteligentes</span> que combinam <span class="highlight">machine learning, visão computacional, automação de processos e controle distribuído</span>. Muitas dessas soluções operam em <span class="highlight">ambientes industriais com IoT</span>, com capacidade de <span class="highlight">tomada de decisão em tempo real e rastreabilidade inteligente</span>. <br>
+
+          <strong>Meu diferencial</strong> é unir profundo conhecimento técnico com uma visão prática de negócios: <strong>Transformo IA de ponta em vantagens competitivas sustentáveis.</strong>
+        </p>
+        
+        <div class="expertise-banner">
+          <h3 class="lang-es">Conocimientos sólidos, resultados comprobables</h3>
+          <h3 class="lang-en">Solid expertise, verifiable results</h3>
+          <h3 class="lang-pt">Conhecimento sólido, resultados verificáveis</h3>
+          <p class="lang-es"> <strong>Cuando contratas un profesional estás comprando resultados, las buenas intenciones no bastan!</strong> <br>
+          Mis capacidades técnicas están respaldadas por una amplia producción científica. Te invito a conocerla y evaluarla directamente desde mis publicaciones.</p>
+          <p class="lang-en"><strong>When you hire a professional you are buying results, good intentions are not enough! </strong> <br> 
+          My technical capabilities are backed by extensive scientific production. I welcome you to examine the scientific validation behind my methods.</p>
+          <p class="lang-pt"><strong>Quando você contrata um profissional você está comprando resultados, boas intenções não são suficientes!</strong> <br>Minhas capacidades técnicas são respaldadas por uma extensa produção científica. Convido você a analisar a validação científica por trás dos meus métodos.</p>
+          <a href="https://scholar.google.com/citations?user=pl3-OGEAAAAJ" target="_blank" class="proof-button lang-es">Ver mis publicaciones</a>
+          <a href="https://scholar.google.com/citations?user=pl3-OGEAAAAJ" target="_blank" class="proof-button lang-en">View my publications</a>
+          <a href="https://scholar.google.com/citations?user=pl3-OGEAAAAJ" target="_blank" class="proof-button lang-pt">Ver minhas publicações</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="container">
+        <h2 class="lang-es">Habilidades Técnicas</h2>
+        <h2 class="lang-en">Technical Skills</h2>
+        <h2 class="lang-pt">Habilidades Técnicas</h2>
+        <ul class="lang-es"> 
+            <li>
+              🤖 <strong>IA y Aprendizaje Automático</strong><br>
+              Redes neuronales, aprendizaje por refuerzo, algoritmos evolutivos, modelos predictivos (TensorFlow, PyTorch, scikit-learn)
+            </li>
+
+            <li>
+              👁️ <strong>Visión Artificial</strong><br>
+              Clasificación de imágenes, detección de defectos, segmentación médica, CNNs integradas en sistemas físicos (OpenCV, YOLO, Mediapipe)
+            </li>
+
+            <li>
+              🧠 <strong>IA Generativa e Inteligencia Conversacional</strong><br>
+              LLMs y transformers (ChatGPT, Llama, RAG), asistentes inteligentes conectados a datos empresariales en tiempo real
+            </li>
+
+            <li>
+              ⚙️ <strong>Robótica y Automatización</strong><br>
+              Control distribuido, sistemas autónomos, microrredes inteligentes, integración IA-robot (ROS, PLC, edge computing)
+            </li>
+
+            <li>
+              🧪 <strong>Ciencia de Datos y Análisis Inteligente</strong><br>
+              Exploración y limpieza de datos, pipelines ETL, análisis estadístico y series temporales (Pandas, NumPy, SQL, Apache Airflow, Grafana, APIs OPC UA)
+            </li>
+
+            <li>
+              🛠️ <strong>Desarrollo Full Stack e Integración</strong><br>
+              Aplicaciones web y mobile con IA integrada (React, React Native, Flask, FastAPI), despliegue en entornos industriales con IoT y trazabilidad
+            </li>
+        </ul>
+
+        <ul class="lang-en"> 
+          <li>
+            🤖 <strong>AI and Machine Learning</strong><br>
+            Neural networks, reinforcement learning, evolutionary algorithms, predictive models (TensorFlow, PyTorch, scikit-learn)
+          </li>
+
+          <li>
+            👁️ <strong>Computer Vision</strong><br>
+            Image classification, defect detection, medical segmentation, CNNs integrated into physical systems (OpenCV, YOLO, Mediapipe)
+          </li>
+
+          <li>
+            🧠 <strong>Generative AI and Conversational Intelligence</strong><br>
+            LLMs and transformers (ChatGPT, Llama, RAG), intelligent assistants connected to enterprise data in real time
+          </li>
+
+          <li>
+            ⚙️ <strong>Robotics and Automation</strong><br>
+            Distributed control, autonomous systems, smart microgrids, AI-robot integration (ROS, PLC, edge computing)
+          </li>
+
+          <li>
+            🧪 <strong>Data Science and Intelligent Analytics</strong><br>
+            Data exploration and cleaning, ETL pipelines, statistical analysis and time series (Pandas, NumPy, SQL, Apache Airflow, Grafana, OPC UA APIs)
+          </li>
+
+          <li>
+            🛠️ <strong>Full Stack Development and Integration</strong><br>
+            Web and mobile apps with integrated AI (React, React Native, Flask, FastAPI), deployed in industrial environments with IoT and traceability
+          </li>
+        </ul>
+        
+        <ul class="lang-pt"> 
+          <li>
+            🤖 <strong>IA e Aprendizado de Máquina</strong><br>
+            Redes neurais, aprendizado por reforço, algoritmos evolutivos, modelos preditivos (TensorFlow, PyTorch, scikit-learn)
+          </li>
+
+          <li>
+            👁️ <strong>Visão Computacional</strong><br>
+            Classificação de imagens, detecção de defeitos, segmentação médica, CNNs integradas a sistemas físicos (OpenCV, YOLO, Mediapipe)
+          </li>
+
+          <li>
+            🧠 <strong>IA Generativa e Inteligência Conversacional</strong><br>
+            LLMs e transformers (ChatGPT, Llama, RAG), assistentes inteligentes conectados a dados corporativos em tempo real
+          </li>
+
+          <li>
+            ⚙️ <strong>Robótica e Automação</strong><br>
+            Controle distribuído, sistemas autônomos, microrredes inteligentes, integração IA-robô (ROS, PLC, edge computing)
+          </li>
+
+          <li>
+            🧪 <strong>Ciência de Dados e Análise Inteligente</strong><br>
+            Exploração e limpeza de dados, pipelines ETL, análise estatística e séries temporais (Pandas, NumPy, SQL, Apache Airflow, Grafana, APIs OPC UA)
+          </li>
+
+          <li>
+            🛠️ <strong>Desenvolvimento Full Stack e Integração</strong><br>
+            Aplicações web e mobile com IA integrada (React, React Native, Flask, FastAPI), implementadas em ambientes industriais com IoT e rastreabilidade
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    
+<section id="proyectos">
+  <div class="container">
+    <h2 class="lang-es">Proyectos destacados</h2>
+    <h2 class="lang-en">Featured Projects</h2>
+    <h2 class="lang-pt">Projetos em destaque</h2>
+
+    <div class="confidential-banner">
+      <div class="confidential-icon">🔒</div>
+      <div>
+        <p class="lang-es"><strong>Nota sobre confidencialidad:</strong> Debido a acuerdos de no divulgación, solo puedo mostrar resúmenes genéricos de mis proyectos.</p>
+        <p class="lang-en"><strong>Confidentiality note:</strong> Due to NDAs, I can only show generic summaries of my projects.</p>
+        <p class="lang-pt"><strong>Nota sobre confidencialidade:</strong> Devido a acordos de não divulgação, só posso mostrar resumos genéricos.</p>
+      </div>
+    </div>
+
+    <div id="carouselProyectos" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="proyecto">
+            <h3 class="lang-es">Mantenimiento predictivo con machine learning</h3>
+            <h3 class="lang-en">Predictive maintenance with machine learning</h3>
+            <h3 class="lang-pt">Manutenção preditiva com aprendizado de máquina</h3>
+            <p class="lang-es"> <span class="highlight_suave">¿Reconocés ese ruido raro que hace una máquina cuando algo no anda bien? </span> Desarrollé junto a mi equipo un sistema predictivo que fusiona redes neuronales LSTM con análisis multivariable de más de 500 señales operativas, integrado directamente a un conjunto de equipos mediante OPC UA para actuar como un sexto sentido tecnológico. En una implementación reciente, no solo anticipamos fallas con precisión de minutos, sino que logramos reducir un 90% las paradas sorpresa y recortamos un 35% los costos de mantenimiento urgente, transformando el caos en una planificación de turnos y recursos milimétrica. Imaginate saber no solo qué máquina fallará, sino exactamente cuándo y cómo posponerlo sin detener la producción!. <span class="highlight_suave">¿Qué porcentaje de tus pérdidas actuales podrías convertir en ahorros con esta capacidad predictiva?</span> </p>
+            <p class="lang-en"><span class="highlight_suave">Do you recognize that weird noise a machine makes when something is wrong?</span> I developed with my team a predictive system that fuses LSTM neural networks with multivariable analysis of more than 500 operational signals, integrated directly to a set of equipment through OPC UA to act as a technological sixth sense. In a recent implementation, not only did we anticipate failures with minute precision, but we were able to reduce surprise outages by 90% and cut emergency maintenance costs by 35%, transforming chaos into millimetric shift and resource planning. Imagine knowing not only which machine will fail, but exactly when and how to postpone it without stopping production!. <span class="highlight_suave">What percentage of your current losses could you turn into savings with this predictive capability?.</span></p>
+            <p class="lang-pt"><span class="highlight_suave">Você conhece aquele barulho estranho que uma máquina faz quando algo não está certo?</span> Eu e minha equipe desenvolvemos um sistema preditivo que combina redes neurais LSTM com análise multivariada de mais de 500 sinais operacionais, integrado diretamente a um conjunto de equipamentos via OPC UA para agir como um sexto sentido tecnológico. Em uma implementação recente, não apenas antecipamos falhas com precisão de minutos, mas reduzimos em 90% as paradas não planejadas e cortamos 35% dos custos de manutenção emergencial, transformando o caos em um planejamento de turnos e recursos milimétrico. Imagine saber não apenas qual máquina vai falhar, mas exatamente quando e como postergar isso sem parar a produção!. <span class="highlight_suave">Que porcentagem das suas perdas atuais você poderia converter em economia com essa capacidade preditiva?.</span></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="proyecto">
+            <h3 class="lang-es">Sistema de detección de defectos en línea para control de calidad</h3>
+            <h3 class="lang-en">Online defect detection system for quality control</h3>
+            <h3 class="lang-pt">Sistema de detecção de defeitos online para controle de qualidade</h3>
+            <p class="lang-es"><span class="highlight_suave">¿Sabías que el 30% de los defectos en líneas de producción solo se detectan cuando generan costosos reprocesos? </span> Desarrollé un sistema de visión artificial que identifica anomalías en tiempo real con precisión superior al 97%, usando cámaras industriales y modelos neuronales entrenados con imágenes reales. El sistema se integró directamente en las líneas de producción existentes sin interrumpir el flujo, generando alertas inmediatas y dashboards con métricas clave para la toma de decisiones. Gracias a este desarrollo se pudieron reducir los defectos en un 60% y costos de garantía en un 45%. <span class="highlight_suave">¿Qué podría optimizar en tu proceso productivo?. </span> </p> 
+            <p class="lang-en"><span class="highlight_suave">Did you know that 30% of production line defects are only detected when they've already caused costly rework? </span> I developed a computer vision system that identifies anomalies in real time with over 97% accuracy, using industrial cameras and neural models trained on real images. The system was integrated directly into existing production lines without disrupting workflow, generating immediate alerts and dashboards with key metrics for decision-making. This solution reduced defects by 60% and warranty costs by 45%. <span class="highlight_suave">What could this optimize in your production process?.</span></p>
+            <p class="lang-pt"><span class="highlight_suave">Você sabia que 30% dos defeitos em linhas de produção só são detectados quando já causaram retrabalhos caros?</span> Desenvolvi um sistema de visão computacional que identifica anomalias em tempo real com mais de 97% de precisão, utilizando câmeras industriais e modelos neurais treinados com imagens reais. O sistema foi integrado diretamente nas linhas de produção existentes sem interromper o fluxo, gerando alertas imediatos e painéis com métricas-chave para tomada de decisão. Esta solução reduziu defeitos em 60% e custos de garantia em 45%. <span class="highlight_suave">O que isso poderia otimizar no seu processo produtivo?.</span></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="proyecto">
+            <h3 class="lang-es">Asistente conversacional para consultas técnicas y de soporte con IA generativa</h3>
+            <h3 class="lang-en">Conversational Assistant for Technical and Support Queries with Generative AI</h3>
+            <h3 class="lang-pt">Assistente Conversacional para Consultas Técnicas e de Suporte com IA Generativa</h3>
+            <p class="lang-es"><span class="highlight_suave">¿Sabías que hasta el 60% del tiempo de tu equipo técnico se desperdicia respondiendo las mismas consultas una y otra vez?.</span> Desarrollamos un asistente de IA conversacional adaptado al vocabulario y al flujo operativo específico de cada empresa. ¿Lo mejor? Funciona de forma local, resguardando la privacidad de los datos, y se conecta directamente a tus sistemas internos para responder —en tiempo real— preguntas como el estado de un equipo, el historial de mantenimientos o métricas productivas. Puede interactuar en lenguaje natural, desde “¿qué significa este error?” hasta “¿cuándo fue el último mantenimiento?” o incluso “¿cuál fue el producto más vendido?”. Esto no es el futuro: es tecnología disponible hoy, integrable con lo que ya usás, que libera a tu personal para enfocarse en lo estratégico. <span class="highlight_suave"> La verdadera pregunta es: ¿cuánto te está costando no tener algo así?.</span></p>
+            <p class="lang-en"><span class="highlight_suave">Did you know that up to 60% of your technical team's time is wasted answering the same queries over and over?</span> We've developed a conversational AI assistant tailored to each company's specific vocabulary and operational flow. The best part? It works locally, safeguarding data privacy, and connects directly to your internal systems to answer - in real time - questions about equipment status, maintenance history, or production metrics. It understands natural language, from 'what does this error mean?' to 'when was the last maintenance?' or even 'what was our best-selling product?'. This isn't the future: it's available technology today, integrable with what you already use, that frees your staff to focus on strategic work. <span class="highlight_suave">The real question is: how much is not having something like this costing you?.</span></p>
+            <p class="lang-pt"><span class="highlight_suave">Sabia que até 60% do tempo da sua equipe técnica é desperdiçado respondendo às mesmas consultas repetidamente?</span> Desenvolvemos um assistente de IA conversacional adaptado ao vocabulário e fluxo operacional específico de cada empresa. O melhor? Funciona localmente, protegendo a privacidade dos dados, e conecta-se diretamente aos seus sistemas internos para responder - em tempo real - perguntas como status de equipamentos, histórico de manutenção ou métricas de produção. Ele interage em linguagem natural, desde 'o que significa este erro?' até 'quando foi a última manutenção?' ou mesmo 'qual foi o produto mais vendido?'. Isso não é o futuro: é tecnologia disponível hoje, integrável ao que você já usa, que libera sua equipe para focar no estratégico. <span class="highlight_suave">A verdadeira pergunta é: quanto está custando não ter algo assim?.</span></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="proyecto">
+            <h3 class="lang-es">La robótica y la IA fueron mi escuela. Ahora aplico eso donde hace falta.</h3>
+            <h3 class="lang-en">Robotics and AI were my schooling. Now I apply them wherever they're needed.</h3>
+            <h3 class="lang-pt">Robótica e IA foram minha formação. Agora, eu as aplico onde quer que sejam necessárias.</h3>
+            <p class="lang-es"><span class="highlight_suave">¿Qué tienen en común un robot submarino autónomo, una fábrica inteligente y un sistema de diagnóstico médico?.</span> Todos son sistemas complejos donde la adaptabilidad, el procesamiento de datos en tiempo real y la toma de decisiones inteligentes marcan la diferencia. En varios de mis proyectos me enfoqué en diseñar y desarrollar sistemas de control inteligente para vehículos submarinos autónomos, combinando deep reinforcement learning, fusión de sensores avanzados (ultrasonido, DVL, IMU, magnetómetros), visión computacional y planificación bioinspirada con redes neuronales memristivas, para maximizar la eficiencia energética. Pero lo más valioso no fue solo la tecnología, sino haber transformado un desafío extremo en una solución escalable. Hoy aplico ese mismo conocimiento en múltiples dominios: diagnósticos asistidos por IA, fábricas inteligentes con digital twins en ROS-Tecnomatix, y cadenas logísticas optimizadas mediante modelos bioinspirados. Porque no se trata solo de algoritmos. Se trata de traducir ciencia profunda en soluciones prácticas que generen impacto real. <span class="highlight_suave">¿Y si tu próximo gran desafío se resuelve con una tecnología que ya dominamos? Hablemos.</span></p>
+            <p class="lang-en"><span class="highlight_suave">What do an autonomous underwater robot, a smart factory, and a medical diagnosis system have in common?.</span> They’re all complex systems where adaptability, real-time data processing, and intelligent decision-making make the difference. In several of my projects, I’ve focused on designing and developing intelligent control systems for autonomous underwater vehicles, combining deep reinforcement learning, fusion of advanced sensors (ultrasound, DVL, IMU, magnetometers), computer vision, and bioinspired planning with memristive neural networks — all to maximize energy efficiency. But the real value wasn’t just the technology itself — it was turning an extreme challenge into a scalable solution. Today, I apply that same knowledge across diverse domains: AI-assisted diagnostics, smart factories with digital twins in ROS-Tecnomatix, and optimized logistics chains using bioinspired models. Because it’s not just about algorithms — it’s about translating deep science into practical solutions with real-world impact. <span class="highlight_suave">What if your next big challenge could be solved with a technology I already master? Let’s talk.</span></p>
+            <p class="lang-pt"><span class="highlight_suave">O que um robô submarino autônomo, uma fábrica inteligente e um sistema de diagnóstico médico têm em comum?.</span> Todos são sistemas complexos onde a adaptabilidade, o processamento de dados em tempo real e a tomada de decisões inteligentes fazem toda a diferença. Em vários dos meus projetos, concentrei-me em projetar e desenvolver sistemas de controle inteligente para veículos submarinos autônomos, combinando deep reinforcement learning, fusão de sensores avançados (ultrassom, DVL, IMU, magnetômetros), visão computacional e planejamento bioinspirado com redes neurais memristivas — tudo para maximizar a eficiência energética. Mas o verdadeiro valor não estava apenas na tecnologia — e sim em transformar um desafio extremo em uma solução escalável. Hoje aplico esse mesmo conhecimento em vários domínios: diagnósticos assistidos por IA, fábricas inteligentes com digital twins em ROS-Tecnomatix e cadeias logísticas otimizadas com modelos bioinspirados. Porque não se trata apenas de algoritmos. Trata-se de traduzir ciência profunda em soluções práticas que gerem impacto real. <span class="highlight_suave">E se o seu próximo grande desafio pudesse ser resolvido com uma tecnologia que eu já domino? Vamos conversar.</span></p>
+          </div>
+        </div>
+          <div class="carousel-item">
+            <div class="proyecto">
+              <h3 class="lang-es">Datos que duermen, decisiones inteligentes</h3>
+              <h3 class="lang-en">Sleeping data, smarter decisions</h3>
+              <h3 class="lang-pt">Dados que dormem, decisões inteligentes</h3>
+              <p class="lang-es"><span class="highlight_suave">¿Sabés qué tienen en común un sensor olvidado, un Excel abandonado y una base de datos que nadie toca?</span> Que probablemente esconden la clave para tomar mejores decisiones... si alguien sabe escucharlos!. En uno de mis proyectos, diseñé un sistema de análisis inteligente que conectó datos dispersos —desde sensores en planta hasta tablas SQL polvorientas—, automatizó los procesos sucios con Apache Airflow y los hizo hablar claro en una aplicación web hecha a medida. ¿El resultado? Más de 700 variables monitoreadas en tiempo real, detectando desde patrones ocultos hasta ineficiencias que costaban miles. En dos semanas, el sistema ya había identificado cuellos de botella críticos, recortando un 20% del tiempo muerto en un área clave. La magia no estuvo en los datos, sino en saber qué preguntarles. <span class="highlight_suave">¿Y si tus archivos, logs y métricas empezaran a trabajar para vos en vez de acumularse en un servidor?.</span></p>
+              <p class="lang-en"><span class="highlight_suave">What do a forgotten sensor, an abandoned spreadsheet, and a dusty database have in common?</span> Probably, they’re hiding the key to better decisions—if someone knows how to listen!. In one of my projects, I built an intelligent analytics system that connected scattered data—from plant-floor sensors to legacy SQL tables—automated messy ETL pipelines with Apache Airflow, and gave it all a clear voice through a custom web dashboard. The result? Over 700 variables monitored in real time, detecting everything from hidden patterns to inefficiencies that were costing thousands. Within two weeks, the system had already flagged critical bottlenecks, cutting unproductive time by 20% in a key process. The magic wasn’t in the data itself—but in knowing what to ask.<span class="highlight_suave"> What if your logs, spreadsheets, and metrics started working for you instead of just sitting on a server?</span></p>
+              <p class="lang-pt"><span class="highlight_suave">O que um sensor esquecido, uma planilha abandonada e um banco de dados empoeirado têm em comum?.</span> Provavelmente, escondem a chave para decisões melhores — se alguém souber ouvi-los. Em um dos meus projetos, criei um sistema de análise inteligente que conectava dados dispersos — de sensores da planta até tabelas SQL legadas —, automatizava os fluxos ETL com Apache Airflow e dava voz a tudo isso por meio de um dashboard web personalizado. O resultado? Mais de 700 variáveis monitoradas em tempo real, detectando desde padrões ocultos até ineficiências que custavam milhares. Em apenas duas semanas, o sistema já havia identificado gargalos críticos e reduzido em 20% o tempo improdutivo de uma área-chave. A mágica não estava nos dados, mas em saber o que perguntar.<span class="highlight_suave"> E se seus arquivos, logs e métricas começassem a trabalhar por você em vez de só ocupar espaço no servidor?</span></p>
+            </div>
+          </div>
+        <div class="carousel-item">
+          <div class="proyecto">
+            <h3 class="lang-es">Del laboratorio a la Industria</h3>
+            <h3 class="lang-en">From the Lab to the Industry</h3>
+            <h3 class="lang-pt">Do Laboratório para a Indústria</h3>
+            <p class="lang-es"><span class="highlight_suave">¿Cuántas buenas ideas se quedan atrapadas en una simulación, una tesis o una demo que nunca llega a producción? Otras brillan en una publicación científica… pero no salen del paper!</span>. Hacer que una tecnología funcione en la industria —con datos reales, personas reales y bajo presión real— requiere algo más. A lo largo de mi carrera, en muchos de los proyectos que desarrollé junto a mi equipo de investigación, trabajamos con una premisa clara: asegurarnos de que la solución no se quede en el laboratorio. Diseñamos interfaces usables, conectamos APIs con sensores y bases de datos, armamos dashboards que hablan claro y construimos sistemas web y mobile que integran IA, automatización y trazabilidad en entornos productivos reales. Trabajo con herramientas como React, Flask, FastAPI, SQL, edge computing e infraestructura industrial. Pero más allá de la tecnología, lo que me importa es que la solución llegue al lugar donde hace la diferencia. <span class="highlight_suave"> Porque una idea no transforma nada… hasta que alguien la hace funcionar!. ¿Qué soluciones en tu empresa están esperando ser puestas en marcha de verdad?.</span></p>
+            <p class="lang-en"><span class="highlight_suave">How many good ideas get stuck in a simulation, a thesis, or a demo that never makes it to production? Others shine in scientific publications… but never leave the paper!.</span> Making a technology work in the industry —with real data, real people, and real pressure— takes something more. Throughout my career, in many of the projects I’ve developed with my research team, we’ve worked with one clear premise: making sure the solution doesn’t stay in the lab. We’ve designed usable interfaces, connected APIs to sensors and databases, built dashboards that speak clearly, and developed web and mobile systems that integrate AI, automation, and traceability in real-world environments. I work with tools like React, Flask, FastAPI, SQL, edge computing, and industrial infrastructure. But beyond the technology, what matters most to me is that the solution reaches the place where it truly makes a difference. <span class="highlight_suave"> Because an idea doesn’t change anything… until someone makes it work!. What solutions in your company are still waiting to be brought to life?</span></p>
+            <p class="lang-pt"><span class="highlight_suave">Quantas boas ideias ficam presas em uma simulação, em uma tese ou em uma demonstração que nunca chega à produção? Outras até brilham em publicações científicas… mas não saem do paper!.</span> Fazer uma tecnologia funcionar na indústria —com dados reais, pessoas reais e sob pressão real— exige algo a mais. Ao longo da minha carreira, em muitos dos projetos que desenvolvi com minha equipe de pesquisa, trabalhamos com uma premissa clara: garantir que a solução não ficasse no laboratório. Projetamos interfaces utilizáveis, conectamos APIs a sensores e bancos de dados, criamos dashboards que comunicam com clareza e desenvolvemos sistemas web e mobile que integram IA, automação e rastreabilidade em ambientes reais. Trabalho com ferramentas como React, Flask, FastAPI, SQL, edge computing e infraestrutura industrial. Mas, mais do que a tecnologia, o que realmente me importa é que a solução chegue ao lugar onde faz a diferença de verdade. <span class="highlight_suave">Porque uma ideia não transforma nada… até que alguém a faça funcionar!. Quais soluções na sua empresa ainda estão esperando para sair do papel de verdade?</span></p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselProyectos" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselProyectos" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+    <section id="contacto">
+      <div class="container">
+        <h2 class="lang-es">Contacto</h2>
+        <h2 class="lang-en">Contact</h2>
+        <h2 class="lang-pt">Contato</h2>
+        <p class="lang-es">Podés escribirme a: <a href="mailto:doctormariano.depaula@gmail.com">doctormariano.depaula@gmail.com</a></p>
+        <p class="lang-en">You can email me at: <a href="mailto:doctormariano.depaula@gmail.com">doctormariano.depaula@gmail.com</a></p>
+        <p class="lang-pt">Você pode me enviar um e-mail para: <a href="mailto:doctormariano.depaula@gmail.com">doctormariano.depaula@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="lang-es">&copy; 2025 Dr. Mariano De Paula. Todos los derechos reservados.</p>
+      <p class="lang-en">&copy; 2025 Ph.D. Mariano De Paula. All rights reserved.</p>
+      <p class="lang-pt">&copy; 2025 Dr. Mariano De Paula. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    function changeLanguage(lang) {
+      // Reset all language classes
+      document.body.classList.remove('language-en', 'language-pt');
+      document.documentElement.lang = lang;
+      
+      if (lang === 'en') {
+        document.body.classList.add('language-en');
+      } else if (lang === 'pt') {
+        document.body.classList.add('language-pt');
+      }
+      
+      // Guardar preferencia en localStorage
+      localStorage.setItem('language', lang);
+    }
+
+    // Cargar idioma guardado al cargar la página
+    document.addEventListener('DOMContentLoaded', function() {
+      const savedLang = localStorage.getItem('language') || 'es';
+      changeLanguage(savedLang);
+    });
+  </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
